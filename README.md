@@ -1,18 +1,16 @@
-## Getting Started
+## Evaluacion Set y Map
+## Nombre:
+Michelle Marca
+## Fecha:
+07/07/2026
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
 
-## Folder Structure
+## Metodo A: filterAndSortSupplies
+En el primer metodo se utilizo la estructura Set ya que esta no permite duplicados, ademas que ordena a la estructura.
+por que si los dos tienes el mismo strock los ordena por codigo de forma ascendente.
 
-The workspace contains two folders by default, where:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Metodo B: groupCodesByStock
+En este metodo
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
